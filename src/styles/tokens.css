@@ -1,0 +1,25 @@
+:root {
+  --bg: #0a0909;
+  --bg-2: #131111;
+  --ink: #ece7de;
+  --muted: #8d867d;
+  --line: rgba(236, 231, 222, 0.16);
+  --red: #e0261c;
+  --red-deep: #5c0d09;
+  --stencil: #5b4fa8;
+
+  --f-brand: 'Inter Variable', 'Helvetica Neue', Arial, sans-serif;
+  --f-wide: 'Archivo Variable', 'Arial Black', sans-serif;
+  --f-mono: 'Roboto Mono Variable', ui-monospace, Menlo, monospace;
+
+  --fs-caps: clamp(10.5px, 0.78vw, 12.5px);
+  --fs-mono: clamp(12px, 0.9vw, 14px);
+  --track-caps: 0.18em;
+
+  --gutter: clamp(16px, 4.2vw, 64px);
+  --nav-h: clamp(64px, 6.4vw, 92px);
+  --gap: clamp(8px, 1.1vw, 18px);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

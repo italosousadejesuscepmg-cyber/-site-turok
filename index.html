@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Turok Tattoo — estúdio de tatuagem em Valparaíso de Goiás</title>
+  <meta name="description" content="Turok Tattoo: realismo, preto e cinza e old school. Três artistas, três macas e mais de 20 premiações. Ed. Terra Brasil, sala 302 · Valparaíso I, Valparaíso de Goiás." />
+  <meta name="theme-color" content="#0a0909" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preload" as="image" href="/img/hero-3072.jpg" imagesrcset="/img/hero-1536.jpg 1536w, /img/hero-3072.jpg 3072w" imagesizes="100vw" fetchpriority="high" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" width="0" height="0">
+    <filter id="limiar" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0.3 0.55 0.15 0 0  0.3 0.55 0.15 0 0  0.3 0.55 0.15 0 0  0 0 0 1 0" result="cinza" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="7" result="ruido" />
+      <feComposite in="cinza" in2="ruido" operator="arithmetic" k1="0" k2="1.55" k3="0.45" k4="-0.3" result="mix" />
+      <feComponentTransfer in="mix">
+        <feFuncR type="discrete" tableValues="0.035 0.035 0.32 0.88" />
+        <feFuncG type="discrete" tableValues="0.03 0.03 0.05 0.15" />
+        <feFuncB type="discrete" tableValues="0.03 0.03 0.04 0.11" />
+      </feComponentTransfer>
+    </filter>
+  </svg>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#estudio" aria-label="Turok, início">turok</a>
+    <nav class="nav__links caps" aria-label="Seções">
+      <span class="nav__pill" aria-hidden="true"></span>
+      <a href="#estudio" data-nav="estudio">Estúdio</a>
+      <a href="#artistas" data-nav="artistas">Artistas</a>
+      <a href="#trabalhos" data-nav="trabalhos">Trabalhos</a>
+      <a href="#contato" data-nav="contato">Contato</a>
+    </nav>
+    <div class="nav__right">
+      <a class="btn btn--light nav__cta" href="#contato">Agendar</a>
+      <button class="btn btn--outline nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav class="menu__links" aria-label="Menu">
+      <a class="wide" href="#estudio">Estúdio</a>
+      <a class="wide" href="#artistas">Artistas</a>
+      <a class="wide" href="#trabalhos">Trabalhos</a>
+      <a class="wide" href="#contato">Contato</a>
+    </nav>
+    <p class="menu__foot caps">Ed. Terra Brasil, sala 302 · Valparaíso I<br />Horário [preencher]</p>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="estudio">
+      <div class="hero__photo">
+        <img src="/img/hero-3072.jpg" srcset="/img/hero-1536.jpg 1536w, /img/hero-3072.jpg 3072w" sizes="100vw" width="3072" height="2048" fetchpriority="high" alt="Tatuador de bigode e tatuagens no pescoço, sob luz vermelha, tatuando as costas de um cliente" />
+      </div>
+      <div class="hero__top">
+        <div class="hero__manifesto">
+          <p class="caps" data-print>Casa de tatuagem autoral.<br />Três artistas, três macas.<br />Mais de 20 premiações.<br />Cada desenho é feito uma vez.</p>
+          <span class="tick"></span>
+        </div>
+        <div class="hero__styles">
+          <p class="caps" data-print>Realismo<br />Preto e cinza<br />Old school<br />Fechamentos</p>
+          <span class="tick"></span>
+        </div>
+      </div>
+      <h1 class="hero__word word" aria-label="Turok"><span class="word__inner" aria-hidden="true"><span class="ch">t</span><span class="ch">u</span><span class="ch">r</span><span class="ch">o</span><span class="ch">k</span></span></h1>
+      <div class="hero__thumb" aria-hidden="true">
+        <div class="hero__slides">
+          <figure class="ink" data-slide><img src="/img/turok/t08-onca-perna.jpg" alt="" width="1024" height="892" decoding="async" /><span class="ink__edge"></span></figure>
+          <figure class="ink" data-slide><img src="/img/turok/t01-guerreira.jpg" alt="" width="1024" height="1119" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+          <figure class="ink" data-slide><img src="/img/turok/t10-polvo.jpg" alt="" width="1024" height="880" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+          <figure class="ink" data-slide><img src="/img/turok/t04-justica.jpg" alt="" width="1024" height="1186" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+        </div>
+        <div class="hero__bars"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+      </div>
+      <p class="hero__city caps" data-fade>Valparaíso de Goiás, GO</p>
+      <p class="hero__addr caps" data-fade>Ed. Terra Brasil, sala 302 · Valparaíso I</p>
+    </section>
+
+    <!-- SESSÃO -->
+    <section class="sessao" id="sessao" aria-labelledby="sessao-title">
+      <div class="sessao__stage">
+        <canvas class="sessao__canvas" aria-hidden="true"></canvas>
+        <img class="sessao__fallback" src="/sessao/final.jpg" alt="Antebraço com um cravo fine line com duas folhas, envolto por uma fita, já curado" loading="lazy" decoding="async" width="1536" height="1024" />
+        <div class="sessao__head">
+          <h2 class="wide" id="sessao-title"><span class="line"><span>Primeiros</span></span><span class="line"><span>passos</span></span></h2>
+          <p class="caps" data-print>Venha conhecer os primeiros<br />passos para sua tattoo.</p>
+          <span class="tick tick--red"></span>
+        </div>
+        <ol class="sessao__steps">
+          <li class="step is-active">
+            <div class="step__head caps"><span><b class="step__num">01</b> · Risco</span><span>00:00</span></div>
+            <div class="step__body"><p>O desenho é seu, feito do zero. Passa pra pele em decalque e ainda dá pra mexer.</p></div>
+          </li>
+          <li class="step">
+            <div class="step__head caps"><span><b class="step__num">02</b> · Traço</span><span>00:35</span></div>
+            <div class="step__body"><p>Agulha de uma ponta só, linha por linha, de baixo pra cima.</p></div>
+          </li>
+          <li class="step">
+            <div class="step__head caps"><span><b class="step__num">03</b> · Sombra</span><span>02:50</span></div>
+            <div class="step__body"><p>Pontilhado em camadas. Pausa de dez minutos a cada hora.</p></div>
+          </li>
+          <li class="step">
+            <div class="step__head caps"><span><b class="step__num">04</b> · Cura</span><span>21 dias</span></div>
+            <div class="step__body"><p>Filme por três dias, pomada por quinze. Retoque grátis até 60 dias.</p></div>
+          </li>
+        </ol>
+        <div class="sessao__clock" aria-hidden="true">
+          <span class="clock__time wide">00:00</span>
+          <span class="clock__unit caps">de sessão</span>
+        </div>
+        <ol class="pager sessao__pager caps" aria-hidden="true">
+          <li class="is-active">01</li><li>02</li><li>03</li><li>04</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ARTISTAS -->
+    <section class="artistas" id="artistas" aria-labelledby="artistas-title">
+      <div class="artistas__stage">
+        <h2 class="sr-only" id="artistas-title">Artistas</h2>
+        <div class="artistas__grid">
+          <div class="pair is-active" data-pair="0">
+            <article class="artist">
+              <div class="artist__photos">
+                <figure class="ink artist__portrait"><img src="/img/turok/p-diogo.jpg" alt="Diogo Turok, de jaqueta preta e tatuagens no pescoço, numa rua à noite" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/turok/t04-justica.jpg" alt="Deusa da justiça em realismo preto e cinza no braço" width="1024" height="1186" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/turok/t08-onca-perna.jpg" alt="Onça-pintada em realismo preto e cinza na perna" width="1024" height="892" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+              </div>
+              <div class="artist__head"><h3 class="artist__name"><span>Diogo</span></h3><span class="artist__tag caps">Tatuador • Premiado 19x</span></div>
+              <p class="artist__bio" data-print>Tatuador na Turok Tattoo. Artista premiado 19 vezes. [preencher] estilo e jeito de trabalhar.</p>
+              <p class="artist__facts caps" data-print>Agenda: [preencher] · a partir de R$ [preencher]</p>
+              <span class="tick"></span>
+              <a class="artist__link caps" href="#trabalhos">Ver trabalhos <span class="arrow">↗</span></a>
+            </article>
+            <span class="pair__rule" aria-hidden="true"></span>
+            <article class="artist">
+              <div class="artist__photos">
+                <figure class="ink artist__portrait"><img src="/img/artistas/p-juno.jpg" alt="Foto provisória: aqui entra o retrato do segundo artista" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/trabalhos/w05-bento.jpg" alt="Blackwork de pinceladas e respingos no braço" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/trabalhos/w04-bento.jpg" alt="Faixa de espinhos em blackwork na panturrilha" width="1024" height="683" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+              </div>
+              <div class="artist__head"><h3 class="artist__name"><span>Artista 2</span></h3><span class="artist__tag caps">Tatuador • [preencher]</span></div>
+              <p class="artist__bio" data-print>[preencher] nome, estilo e jeito de trabalhar.</p>
+              <p class="artist__facts caps" data-print>Agenda: [preencher] · a partir de R$ [preencher]</p>
+              <span class="tick"></span>
+              <a class="artist__link caps" href="#trabalhos">Ver trabalhos <span class="arrow">↗</span></a>
+            </article>
+          </div>
+          <div class="pair" data-pair="1">
+            <article class="artist">
+              <div class="artist__photos">
+                <figure class="ink artist__portrait"><img src="/img/artistas/p-odara.jpg" alt="Foto provisória: aqui entra o retrato do terceiro artista" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/trabalhos/w07-odara.jpg" alt="Retrato realista de uma senhora de lenço no antebraço" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/trabalhos/w09-odara.jpg" alt="Retrato realista de um cachorro no braço" width="1024" height="1536" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+              </div>
+              <div class="artist__head"><h3 class="artist__name"><span>Artista 3</span></h3><span class="artist__tag caps">Tatuador • [preencher]</span></div>
+              <p class="artist__bio" data-print>[preencher] nome, estilo e jeito de trabalhar.</p>
+              <p class="artist__facts caps" data-print>Agenda: [preencher] · a partir de R$ [preencher]</p>
+              <span class="tick"></span>
+              <a class="artist__link caps" href="#trabalhos">Ver trabalhos <span class="arrow">↗</span></a>
+            </article>
+            <span class="pair__rule" aria-hidden="true"></span>
+            <article class="artist">
+              <div class="artist__photos">
+                <figure class="ink artist__portrait"><img src="/img/turok/t11-pernas.jpg" alt="Duas pernas fechadas em preto e cinza" width="1024" height="891" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work is-color"><img src="/img/turok/t12-pantera-cobra.jpg" alt="Pantera e cobra em old school colorido na perna" width="1024" height="880" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+                <figure class="ink artist__work"><img src="/img/turok/t05-fechamento.jpg" alt="Fechamento de braço em realismo preto e cinza" width="1024" height="906" loading="lazy" decoding="async" /><span class="ink__edge"></span></figure>
+              </div>
+              <div class="artist__head"><h3 class="artist__name"><span>Turok</span></h3><span class="artist__tag caps">Estúdio • Valparaíso I</span></div>
+              <p class="artist__bio" data-print>Três artistas, três macas e mais de 20 premiações. Ed. Terra Brasil, sala 302, Esplanada III · Valparaíso I.</p>
+              <p class="artist__facts caps" data-print>Orçamento pelo WhatsApp</p>
+              <span class="tick"></span>
+              <a class="artist__link caps" href="#contato">Agendar <span class="arrow">↗</span></a>
+            </article>
+          </div>
+        </div>
+        <ol class="pager artistas__pager caps" aria-hidden="true"><li class="is-active">01</li><li>02</li></ol>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="galeria" id="trabalhos" aria-labelledby="galeria-title">
+      <div class="galeria__stage">
+        <div class="galeria__head">
+          <div class="galeria__title">
+            <h2 class="wide" id="galeria-title"><span class="line"><span>Galeria</span></span></h2>
+            <div class="galeria__sub"><p class="caps" data-print>Tatuagens feitas<br />aqui, na Turok.</p><span class="tick"></span></div>
+          </div>
+          <div class="galeria__never"><p class="caps" data-print>Nenhuma<br />se repete.</p><span class="tick tick--red"></span></div>
+          <figure class="galeria__rosto" aria-hidden="true">
+            <img src="/img/rosto.jpg" alt="" width="900" height="900" loading="lazy" decoding="async" />
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="0" y1="10" x2="0.6" y2="100" /><line x1="-4" y1="38" x2="56" y2="49" /><line x1="36" y1="98" x2="104" y2="92" /><line x1="64" y1="-2" x2="62" y2="40" /></svg>
+          </figure>
+          <div class="galeria__corpos"><p class="caps">Corpos<br />Histórias<br />Traços<br />Pessoas</p><span class="tick tick--red"></span></div>
+        </div>
+        <button class="galeria__clear btn btn--red caps" type="button" hidden>Só <span data-who>diogo</span> ✕</button>
+        <div class="galeria__rail">
+          <div class="galeria__track">
+            <div class="col c1">
+              <figure class="ink work" data-artist="turok" style="--h:74%"><img src="/img/turok/t04-justica.jpg" alt="Deusa da justiça em realismo preto e cinza no braço" width="1024" height="1186" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t04-justica.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Realismo</figcaption></figure>
+              <div class="col__note"><span class="tick tick--red"></span><p class="caps">Diferentes traços.<br />Mesmo cuidado.</p></div>
+            </div>
+            <div class="col c2">
+              <figure class="ink work" data-artist="turok" style="--h:36%"><img src="/img/turok/t12-pantera-cobra.jpg" alt="Pantera e cobra em old school colorido na perna" width="1024" height="880" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t12-pantera-cobra.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Old school</figcaption></figure>
+              <figure class="ink work" data-artist="turok" style="--h:27%"><img src="/img/turok/t09-mulheres-oldschool.jpg" alt="Duas mulheres com rosas em old school colorido na perna" width="1024" height="892" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t09-mulheres-oldschool.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Old school</figcaption></figure>
+              <figure class="ink work" data-artist="turok" style="--h:33%"><img src="/img/turok/t13-pirata.jpg" alt="Pirata com caveira em old school colorido na coxa" width="1024" height="881" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t13-pirata.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Old school</figcaption></figure>
+            </div>
+            <div class="col c3">
+              <figure class="ink work" data-artist="turok" style="--h:64%"><img src="/img/turok/t01-guerreira.jpg" alt="Guerreira de capacete em realismo preto e cinza no braço" width="1024" height="1119" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t01-guerreira.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Realismo</figcaption></figure>
+              <figure class="ink work" data-artist="turok" style="--h:36%"><img src="/img/turok/t08-onca-perna.jpg" alt="Onça-pintada em realismo preto e cinza na perna" width="1024" height="892" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t08-onca-perna.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Realismo</figcaption></figure>
+            </div>
+            <div class="col c4">
+              <figure class="ink work" data-artist="turok" style="--h:38%"><img src="/img/turok/t02-rosa-mao.jpg" alt="Rosa em preto e cinza na mão" width="1024" height="1191" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t02-rosa-mao.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Preto e cinza</figcaption></figure>
+              <figure class="ink work" data-artist="turok" style="--h:62%"><img src="/img/turok/t06-gangster.jpg" alt="Gângster e jornal antigo em realismo no antebraço" width="1024" height="913" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t06-gangster.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Realismo</figcaption></figure>
+            </div>
+            <div class="col c5">
+              <figure class="ink work" data-artist="turok" style="--h:100%"><img src="/img/turok/t05-fechamento.jpg" alt="Fechamento de braço em realismo preto e cinza" width="1024" height="906" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t05-fechamento.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Fechamento</figcaption></figure>
+            </div>
+            <div class="col c6">
+              <figure class="ink work" data-artist="turok" style="--h:55%"><img src="/img/turok/t03-onca-flores.jpg" alt="Onça com lua e flores no braço" width="1024" height="1180" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t03-onca-flores.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Realismo</figcaption></figure>
+              <figure class="ink work" data-artist="turok" style="--h:45%"><img src="/img/turok/t14-samurai.jpg" alt="Espadachim de anime em preto e cinza na panturrilha" width="1024" height="915" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t14-samurai.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Preto e cinza</figcaption></figure>
+            </div>
+            <div class="col c7">
+              <figure class="ink work" data-artist="turok" style="--h:100%"><img src="/img/turok/t10-polvo.jpg" alt="Polvo em preto e cinza no antebraço" width="1024" height="880" loading="lazy" decoding="async" /><img class="work__red" src="/img/turok/t10-polvo.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" /><span class="ink__edge"></span><figcaption class="caps">Turok · Preto e cinza</figcaption></figure>
+            </div>
+          </div>
+        </div>
+        <aside class="galeria__side" aria-hidden="true">
+          <ol class="pager galeria__pager caps"><li class="is-active">01</li><li>02</li><li>03</li><li>04</li></ol>
+          <div class="galeria__place"><span class="tick tick--red"></span><p class="caps">Valparaíso<br />de Goiás<br />BR</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- AGENDAR -->
+    <section class="contato" id="contato" aria-labelledby="contato-title">
+      <h2 class="contato__title word wide" id="contato-title"><span class="word__inner">Agendar</span></h2>
+      <p class="contato__sub caps" data-print>Orçamento em até 48 h,<br />pelo WhatsApp.</p>
+      <div class="contato__grid">
+        <form class="pedido" id="pedido" action="https://wa.me/" method="get" target="_blank">
+          <fieldset class="pedido__step">
+            <legend class="caps"><b>01</b> Com quem</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="quem" value="diogo" checked /><span>Diogo</span></label>
+              <label class="chip"><input type="radio" name="quem" value="artista2" /><span>Artista 2</span></label>
+              <label class="chip"><input type="radio" name="quem" value="artista3" /><span>Artista 3</span></label>
+              
+              <label class="chip"><input type="radio" name="quem" value="qualquer" /><span>Tanto faz</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="pedido__step">
+            <legend class="caps"><b>02</b> Onde no corpo</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="onde" value="antebraco" checked /><span>Antebraço</span></label>
+              <label class="chip"><input type="radio" name="onde" value="braco" /><span>Braço</span></label>
+              <label class="chip"><input type="radio" name="onde" value="costas" /><span>Costas</span></label>
+              <label class="chip"><input type="radio" name="onde" value="costela" /><span>Costela</span></label>
+              <label class="chip"><input type="radio" name="onde" value="perna" /><span>Perna</span></label>
+              <label class="chip"><input type="radio" name="onde" value="pescoco" /><span>Pescoço</span></label>
+              <label class="chip"><input type="radio" name="onde" value="outro" /><span>Outro</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="pedido__step">
+            <legend class="caps"><b>03</b> Tamanho</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="tamanho" value="p" /><span>Até 5 cm</span></label>
+              <label class="chip"><input type="radio" name="tamanho" value="m" checked /><span>5 a 15 cm</span></label>
+              <label class="chip"><input type="radio" name="tamanho" value="g" /><span>15 a 30 cm</span></label>
+              <label class="chip"><input type="radio" name="tamanho" value="f" /><span>Fechamento</span></label>
+            </div>
+          </fieldset>
+          <div class="pedido__step">
+            <label class="caps pedido__label" for="ideia"><b>04</b> A ideia</label>
+            <textarea id="ideia" name="ideia" rows="2" maxlength="240" placeholder="Conta em duas linhas. Referência você manda depois, no WhatsApp."></textarea>
+          </div>
+          <div class="pedido__out">
+            <p class="caps pedido__arrow">→ Sua mensagem</p>
+            <p class="pedido__msg" aria-live="polite">Oi, Turok! Quero tatuar com o Diogo, no antebraço, de 5 a 15 cm.</p>
+            <input type="hidden" name="text" value="Oi, Turok! Quero tatuar com o Diogo, no antebraço, de 5 a 15 cm." />
+            <button class="btn btn--red" type="submit">Mandar no WhatsApp ↗</button>
+          </div>
+        </form>
+        <div class="contato__side">
+          <dl class="regras caps">
+            <div><dt>Sinal</dt><dd>[preencher]</dd></div>
+            <div><dt>Mínimo</dt><dd>[preencher]</dd></div>
+            <div><dt>Retoque</dt><dd>[preencher]</dd></div>
+            <div><dt>Idade</dt><dd>Só maiores de 18, com documento</dd></div>
+            <div><dt>Horário</dt><dd>[preencher]</dd></div>
+            <div><dt>Endereço</dt><dd>Ed. Terra Brasil, sala 302 · Valparaíso I</dd></div>
+          </dl>
+          <figure class="contato__crop" aria-hidden="true">
+            <div class="contato__frame"><img src="/img/hero-1536.jpg" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></div>
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="8" y1="-4" x2="5" y2="104" /><line x1="-4" y1="70" x2="104" y2="78" /></svg>
+            <figcaption class="caps">Maca 2 · terça, 15h</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__cols caps">
+      <p>Casa de tatuagem autoral<br />Valparaíso de Goiás, GO</p>
+      <p>Ed. Terra Brasil, sala 302<br />Esplanada III · Valparaíso I</p>
+      <p><a href="#contato">WhatsApp [preencher]</a><br /><a href="https://www.instagram.com/turoktattoo/" target="_blank" rel="noopener">Instagram ↗</a></p>
+      <p class="footer__copy">© 2026 Turok Tattoo<br />Todos os desenhos são dos artistas</p>
+    </div>
+    <p class="footer__word word" aria-hidden="true"><span class="word__inner">turok</span></p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
