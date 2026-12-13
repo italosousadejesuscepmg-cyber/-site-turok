@@ -49,12 +49,14 @@ void main() {
 }
 `;
 
+// BASE_URL: o site também roda em subpasta (GitHub Pages)
+const B = import.meta.env.BASE_URL;
 const MAPS = [
-  ['tF', '/sessao/final.jpg', 'LINEAR'],
-  ['tC', '/sessao/limpa.jpg', 'LINEAR'],
-  ['tD', '/sessao/tinta.png', 'NEAREST'],
-  ['tH', '/sessao/halo.png', 'NEAREST'],
-  ['tS', '/sessao/risco.png', 'LINEAR'],
+  ['tF', B + 'sessao/final.jpg', 'LINEAR'],
+  ['tC', B + 'sessao/limpa.jpg', 'LINEAR'],
+  ['tD', B + 'sessao/tinta.png', 'NEAREST'],
+  ['tH', B + 'sessao/halo.png', 'NEAREST'],
+  ['tS', B + 'sessao/risco.png', 'LINEAR'],
 ];
 
 function compile(gl, type, src) {
